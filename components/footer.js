@@ -45,7 +45,7 @@
             <div class="footer-powered-by" aria-label="Event platform">
                 <span class="footer-powered-by-label">Powered by</span>
                 <a href="https://urnextevent.com/" target="_blank" rel="noopener noreferrer" class="footer-powered-by-link">
-                    <img src="urnextevent-logo.png" alt="urnextevent.com" class="footer-powered-by-logo">
+                    <img src="urnextevent-logo.png?v=2" alt="urnextevent.com" class="footer-powered-by-logo">
                 </a>
             </div>
         </div>
