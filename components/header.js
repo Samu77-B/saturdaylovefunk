@@ -73,18 +73,17 @@
             <nav id="mainNav">
                 <ul>
                     <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#upcoming">Upcoming</a></li>
                     <li><a href="index.html#about">About</a></li>
-                    <li><a href="index.html#lineup">Line Up</a></li>
-                    <li><a href="index.html#past-lineup">Past Line Up</a></li>
-                    <li><a href="index.html#running-order">Running Order</a></li>
+                    <li><a href="past-events.html">Past Events</a></li>
                     <li><a href="gallery-2026.html">Gallery</a></li>
                     <li class="nav-item-merch"><a href="merch.html">Merch</a></li>
                     <li><a href="https://open.spotify.com/user/31l67ucegyd54r3r3kczdbnoikim?si=b9f49e3e56b34b87" target="_blank" rel="noopener noreferrer">Spotify</a></li>
                     <li><a href="terms-and-conditions.html">Terms & Conditions</a></li>
                 </ul>
                 <div class="nav-buttons">
-                    <a href="index.html#scala-recap" class="btn btn-fill nav-btn">Watch the recap</a>
-                    <a href="index.html#lineup" class="btn nav-btn">Who played</a>
+                    <a href="index.html#newsletter" class="btn btn-fill nav-btn">Stay in the loop</a>
+                    <a href="past-events.html" class="btn nav-btn">Past events</a>
                 </div>
             </nav>
         </header>

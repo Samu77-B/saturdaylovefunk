@@ -25,9 +25,9 @@
                 <p>Sponsors: Winkworth &amp; Philanthropy London</p>
             </div>
             <div class="footer-col">
-                <h4>The Dancefloor Reunion</h4>
-                <p>Scala<br>Kings Cross<br>London N1 9NL</p>
-                <p>Sunday 8th November 2026<br>A huge success — thank you</p>
+                <h4>Upcoming 2027</h4>
+                <p>SLF Scala<br>March 2027<br>Scala, Kings Cross</p>
+                <p>Saturday Love All Dayer<br>Saturday 10th July 2027<br>Broomfield Park, Palmers Green</p>
             </div>
             <div class="footer-col">
                 <h4>Contact</h4>

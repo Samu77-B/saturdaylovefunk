@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Past Events | Saturday Love Funk</title>
+  <meta name="description" content="Relive Saturday Love Funk nights: The Dancefloor Reunion at Scala on 8th November 2026, and the All Dayers at Broomfield Park in 2026, 2025 and 2024.">
+  <link rel="canonical" href="https://saturdaylovefunk.com/past-events.html">
+  <link rel="icon" type="image/png" href="images/fav.png">
+  <link rel="preconnect" href="https://assets-persist.lovart.ai">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/super-brave-2" rel="stylesheet">
+  <link rel="preload" href="https://assets-persist.lovart.ai/agent-static-assets/MiSans-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="https://assets-persist.lovart.ai/agent-static-assets/NotoSerifCJKsc-Regular.otf" as="font" type="font/otf" crossorigin>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+  <style>
+    @font-face{font-family:'NotoSerifSC-Reg';src:url('https://assets-persist.lovart.ai/agent-static-assets/NotoSerifCJKsc-Regular.otf');font-weight:400;font-display:swap}
+    @font-face{font-family:'MiSans';src:url('https://assets-persist.lovart.ai/agent-static-assets/MiSans-Regular.ttf');font-display:swap}
+    :root{--primary-orange:#EE592D;--cream-beige:#F2DD99;--gold:#c9a961;--bg-dark:#0a0a0a;--text-light:#f5f1f0}
+    *{margin:0;padding:0;box-sizing:border-box} html{scroll-behavior:smooth}
+    body{width:100%;max-width:100%;background-color:var(--bg-dark);color:var(--text-light);font-family:'NotoSerifSC-Reg','Georgia','Times New Roman',serif;overflow-x:hidden}
+    a{text-decoration:none;color:inherit;transition:.3s}
+    .grid-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:100px 100px;pointer-events:none;z-index:999}
+    .btn{display:inline-block;padding:12px 30px;font-family:'MiSans',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:1px;border:2px solid var(--gold);color:var(--gold);background:transparent;cursor:pointer;transition:all .3s ease;font-size:12px}
+    .btn:hover{background:var(--gold);color:var(--bg-dark)} .btn-fill{background:var(--primary-orange);border-color:var(--primary-orange);color:#fff} .btn-fill:hover{background:#d4481f;border-color:#d4481f}
+    header{width:100%;padding:20px;display:flex;flex-direction:column;align-items:stretch;background:rgba(10,10,10,.95);border-bottom:1px solid rgba(201,169,97,.2);position:fixed;top:0;z-index:1000;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:padding .3s ease,box-shadow .3s ease}
+    .header-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;width:100%;gap:8px;min-width:0}
+    .header-left{justify-self:start;min-width:0;position:relative;z-index:2}
+    .header-sponsors{justify-self:center;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;max-width:min(58vw,420px)}
+    .header-sponsors-logos{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:18px}
+    .header-actions{display:flex;align-items:center;gap:10px;justify-self:end;position:relative;z-index:2}
+    .header-spotify-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;color:var(--text-light);line-height:1;opacity:.95;transition:color .3s,opacity .3s;text-decoration:none;min-width:0}
+    .header-spotify-link i{font-size:clamp(26px,5vw,38px);flex-shrink:0}
+    .header-spotify-label{font-family:'MiSans',sans-serif;font-size:clamp(9px,2.4vw,12px);font-weight:700;letter-spacing:.04em;color:inherit;line-height:1.15;text-align:left;max-width:10em}
+    .header-spotify-link:hover{color:#1ed760;opacity:1}
+    header.scrolled-up .header-spotify-link i{font-size:clamp(22px,4.5vw,32px)}
+    header.scrolled-up .header-spotify-label{font-size:clamp(8px,2.1vw,11px)}
+    .logo{display:flex;align-items:center;gap:8px} .logo img{height:60px;width:auto;object-fit:contain}
+    .logo img.logo-sponsor-phil,.header-sponsors img.logo-sponsor-phil{height:39px}
+    .header-sponsors .logo-sponsor-wink-wrap img{height:60px;width:auto;object-fit:contain}
+    .logo-sponsor-wink-label{font-family:Impact,Haettenschweiler,"Arial Narrow Bold",sans-serif;color:#fff;line-height:1.15}
+    .header-sponsors .logo-sponsor-wink-label{font-size:clamp(14px,3.5vw,20px);margin-bottom:8px;text-align:center;display:block;width:100%;white-space:nowrap}
+    .menu-toggle{display:block;background:none;border:none;color:var(--text-light);font-size:48px;cursor:pointer;padding:5px;z-index:1001;position:relative;transition:font-size .3s ease}
+    .menu-toggle:hover{color:var(--gold)} header.scrolled-up{padding:12px 20px;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+    header.scrolled-up .header-left .logo img{height:40px} header.scrolled-up .header-sponsors .logo-sponsor-wink-wrap img{height:40px} header.scrolled-up .menu-toggle{font-size:32px}
+    nav{display:block;position:fixed;top:0;right:-100%;width:300px;max-width:80%;height:100vh;background:rgba(10,10,10,.98);border-left:1px solid rgba(201,169,97,.2);padding:80px 30px 30px;z-index:999;transition:right .6s ease;overflow-y:auto;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+    nav.active{right:0} nav ul{list-style:none;display:flex;flex-direction:column;gap:30px}
+    nav a{font-family:'MiSans',sans-serif;font-size:14px;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-light);position:relative;display:block;padding:15px 0;border-bottom:1px solid rgba(201,169,97,.1)}
+    nav a:hover{color:var(--gold)}
+    .nav-buttons{display:flex;flex-direction:column;gap:15px;margin-top:40px;padding-top:30px;border-top:1px solid rgba(201,169,97,.2)}
+    .nav-btn{text-align:center;font-size:13px !important;padding:14px 25px !important;border-bottom:none !important;border:2px solid var(--gold) !important}
+    .nav-btn.btn-fill{border-color:var(--primary-orange) !important}
+    .nav-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.7);z-index:998;opacity:0;transition:opacity .6s ease}
+    .nav-overlay.active{display:block;opacity:1}
+    main{padding-top:115px}
+    footer{background:#050505;padding:40px 20px;border-top:1px solid #222;display:flex;flex-direction:column;gap:40px}
+    .footer-col{width:100%}
+    .footer-col h4{font-family:'MiSans',sans-serif;color:var(--gold);font-size:16px;margin-bottom:20px;text-transform:uppercase;letter-spacing:.06em}
+    .footer-col p,.footer-col a{color:#bbb;font-family:'MiSans',sans-serif;font-size:13px;line-height:2;display:block}
+    .footer-col a:hover{color:var(--primary-orange)}
+    .footer-bottom{width:100%;text-align:center;padding:30px 20px;background:#000;color:#aaa;font-size:12px;font-family:'MiSans',sans-serif;display:flex;flex-direction:column;gap:10px}
+    .footer-bottom a{color:var(--gold);text-decoration:none;transition:color .3s} .footer-bottom a:hover{color:var(--primary-orange)}
+    .footer-powered-by{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:4px}
+    .footer-powered-by-label{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#888}
+    .footer-powered-by-logo{height:clamp(24px,5vw,36px);width:auto;display:block}
+    .btn i{margin-right:8px}
+    .page-hero{width:min(1100px,calc(100% - 40px));margin:0 auto;padding:36px 0 12px;text-align:center}
+    .page-kicker{font-family:'MiSans',sans-serif;text-transform:uppercase;letter-spacing:.16em;color:var(--gold);font-size:12px;margin-bottom:12px}
+    .page-title{font-family:'Super Brave','Anton',Impact,'Arial Black',sans-serif;text-transform:uppercase;font-size:clamp(38px,7vw,78px);line-height:1.05;background:linear-gradient(to bottom,#fff 30%,var(--cream-beige) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:12px}
+    .page-subtitle{font-family:'MiSans',sans-serif;font-size:16px;color:rgba(245,241,240,.9);max-width:62ch;line-height:1.7;margin:0 auto}
+    .event-block{width:min(1100px,calc(100% - 40px));margin:0 auto;padding:36px 0 20px;scroll-margin-top:120px}
+    .event-block h2{font-family:'Super Brave','Anton',Impact,'Arial Black',sans-serif;text-transform:uppercase;font-size:clamp(26px,4vw,40px);color:var(--gold);margin:12px 0 8px;letter-spacing:.5px}
+    .event-meta{font-family:'NotoSerifSC-Reg',Georgia,serif;font-style:italic;color:var(--primary-orange);font-size:18px;margin-bottom:14px}
+    .event-copy{font-family:'MiSans',sans-serif;color:rgba(245,241,240,.9);line-height:1.8;font-size:15px;max-width:68ch;margin-bottom:22px}
+    .recap-player{width:100%;max-width:900px;border-radius:10px;overflow:hidden;border:1px solid rgba(201,169,97,.28);background:#000;margin-bottom:24px}
+    .recap-player video{width:100%;height:auto;display:block}
+    .event-actions{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 28px}
+    .dj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:28px}
+    .dj-card{display:block;background:rgba(26,26,26,.9);border:1px solid rgba(201,169,97,.22);border-radius:8px;overflow:hidden;transition:border-color .3s,transform .3s}
+    .dj-card:hover{border-color:var(--primary-orange);transform:translateY(-4px)}
+    .dj-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+    .dj-card h3{font-family:'MiSans',sans-serif;font-size:13px;padding:10px 10px 4px;color:var(--text-light)}
+    .dj-card p{font-family:'MiSans',sans-serif;font-size:12px;padding:0 10px 12px;color:#aaa}
+    .act-list{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:24px}
+    .act-list a,.act-list span{display:block;font-family:'MiSans',sans-serif;padding:14px 16px;border:1px solid rgba(201,169,97,.22);border-radius:8px;background:rgba(26,26,26,.85)}
+    .act-list a:hover{border-color:var(--gold);color:var(--gold)}
+    .act-list strong{display:block;color:var(--text-light);margin-bottom:2px}
+    .act-list em{font-style:normal;color:#aaa;font-size:13px}
+    .archive-grid{display:grid;grid-template-columns:1fr;gap:16px;width:min(1100px,calc(100% - 40px));margin:0 auto 70px}
+    .archive-card{display:block;padding:22px 20px;border:1px solid rgba(201,169,97,.28);border-radius:10px;background:rgba(26,26,26,.9)}
+    .archive-card:hover{border-color:var(--primary-orange)}
+    .archive-card h3{font-family:'Super Brave','Anton',Impact,sans-serif;text-transform:uppercase;font-size:22px;color:var(--cream-beige);margin-bottom:6px}
+    .archive-card p{font-family:'MiSans',sans-serif;color:#bbb;font-size:14px;line-height:1.6}
+    @media (min-width:768px){
+      header{padding:25px 40px} header.scrolled-up{padding:15px 30px}
+      header.scrolled-up .header-left .logo img{height:50px}
+      header.scrolled-up .header-sponsors .logo-sponsor-wink-wrap img{height:50px}
+      header.scrolled-up .menu-toggle{font-size:40px}
+      .logo img{height:75px} .header-sponsors .logo-sponsor-wink-wrap img{height:75px}
+      .logo img.logo-sponsor-phil,.header-sponsors img.logo-sponsor-phil{height:49px}
+      nav{width:400px;padding:100px 40px 40px} nav a{font-size:16px;padding:18px 0}
+      footer{flex-direction:row;flex-wrap:wrap;padding:60px 40px;justify-content:space-between}
+      .footer-col{width:calc(50% - 20px)} .footer-col p,.footer-col a{font-size:14px}
+      main{padding-top:120px}
+      .dj-grid{grid-template-columns:repeat(4,1fr);gap:16px}
+      .act-list{grid-template-columns:repeat(2,1fr)}
+      .archive-grid{grid-template-columns:repeat(2,1fr);gap:20px}
+      .btn{padding:15px 35px;font-size:13px}
+    }
+    @media (min-width:1024px){
+      header{padding:25px 80px} header.scrolled-up{padding:15px 60px}
+      .logo img{height:90px} .header-sponsors .logo-sponsor-wink-wrap img{height:90px}
+      .logo img.logo-sponsor-phil,.header-sponsors img.logo-sponsor-phil{height:59px}
+      footer{padding:80px 100px;flex-wrap:nowrap} .footer-col{width:auto}
+      .btn{padding:15px 40px;font-size:14px}
+    }
+    @media (max-width:767px){
+      header{padding:10px 12px}
+      header.scrolled-up{padding:8px 14px 8px}
+      .header-bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto;column-gap:6px;row-gap:0;align-items:center}
+      .header-left{grid-column:1;grid-row:1}
+      .header-actions{grid-column:3;grid-row:1;justify-self:end;gap:4px;flex-shrink:0}
+      .header-sponsors{grid-column:2;grid-row:1;justify-self:center;width:auto;max-width:100%}
+      .header-sponsors .logo-sponsor-wink-label{display:none}
+      .header-sponsors-logos{gap:8px}
+      .menu-toggle{font-size:36px;padding:2px 4px;line-height:1}
+      header.scrolled-up .menu-toggle{font-size:32px}
+      .header-spotify-link{gap:0}
+      .header-spotify-link i{font-size:28px}
+      header.scrolled-up .header-spotify-link i{font-size:24px}
+      .header-spotify-label{display:none}
+      nav{padding-top:80px}
+      main{padding-top:80px}
+    }
+  </style>
+</head>
+<body>
+  <div class="grid-overlay"></div>
+  <div id="header-container"></div>
+
+  <main>
+    <section class="page-hero">
+      <p class="page-kicker">The nights so far</p>
+      <h1 class="page-title">Past Events</h1>
+      <p class="page-subtitle">The Dancefloor Reunion at Scala, and the All Dayers in Broomfield Park. More nights will land here as they happen.</p>
+    </section>
+
+    <section class="event-block" id="scala-2026">
+      <p class="page-kicker">The Dancefloor Reunion</p>
+      <h2>SLF Scala</h2>
+      <p class="event-meta">Sunday 8th November 2026 · Scala, Kings Cross</p>
+      <p class="event-copy">A packed afternoon and night of jazz funk, soul and boogie. Thank you to everyone who came, danced and kept the groove alive.</p>
+      <div class="recap-player">
+        <video controls playsinline preload="metadata" poster="images/abi-hero-image.png" aria-label="Saturday Love Funk Scala 2026 compilation">
+          <source src="vids/SLF%20Scala%2026%20-%20small.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="event-actions">
+        <a class="btn btn-fill" href="lineup-november-djs.html">Meet the DJs</a>
+        <a class="btn" href="gallery-2026.html">2026 gallery</a>
+      </div>
+      <div class="dj-grid">
+        <a class="dj-card" href="lineup-november-djs.html#colin-curtis"><img src="images/Colin-01.jpg" alt="Colin Curtis"><h3>Colin Curtis</h3><p>HitMix Radio</p></a>
+        <a class="dj-card" href="lineup-november-djs.html#graham-grumpy-brown"><img src="images/Graham-01.jpg" alt="Graham Grumpy Brown"><h3>Graham ‘Grumpy’ Brown</h3><p>Music Without Labels</p></a>
+        <a class="dj-card" href="lineup-november-djs.html#akin-shenbanjo-jr"><img src="images/Akin-01.jpg" alt="Akin Shenbanjo Jr."><h3>Akin Shenbanjo Jr.</h3><p>Streetsounds Radio</p></a>
+        <a class="dj-card" href="lineup-november-djs.html#abi-clarke"><img src="images/Abi-01.jpg" alt="Abi Clarke"><h3>Abi Clarke</h3><p>Mi-Soul Radio</p></a>
+        <a class="dj-card" href="lineup-november-djs.html#paul-lewis"><img src="images/Paul-01.jpg" alt="Paul Lewis"><h3>Paul Lewis</h3><p>Solar Radio</p></a>
+        <a class="dj-card" href="lineup-november-djs.html#richard-marzetti"><img src="images/Richard-01.jpg" alt="Richard Marzetti"><h3>Richard Marzetti</h3><p>Solar Radio</p></a>
+        <a class="dj-card" href="lineup-november-djs.html#richie-tee"><img src="images/Richie-01.jpg" alt="Richie Tee"><h3>Richie Tee</h3><p>DiverseFM &amp; Jazz FM</p></a>
+        <a class="dj-card" href="lineup-november-djs.html#linda-muriel"><img src="images/Linda-Muriel-01.jpg" alt="Linda Muriel"><h3>Linda Muriel</h3><p>Incognito</p></a>
+      </div>
+    </section>
+
+    <section class="event-block" id="all-dayer-2026">
+      <p class="page-kicker">Saturday Love #3</p>
+      <h2>SLF26 All Dayer</h2>
+      <p class="event-meta">Saturday 11th July 2026 · Broomfield Park, Palmers Green</p>
+      <p class="event-copy">Our third outdoor all-dayer. Live bands, radio DJs and a park full of groove from the afternoon into the night.</p>
+      <div class="act-list">
+        <a href="lineup-city-funk-orchestra.html"><strong>City Funk Orchestra</strong><em>feat. Imaani &amp; Mary Pearce</em></a>
+        <a href="lineup-shakatak.html"><strong>Shakatak</strong><em>Legendary funk &amp; soul band</em></a>
+        <a href="lineup-sasha-bond.html"><strong>Sasha Jane Bond</strong><em>and her band Askalberto</em></a>
+        <a href="lineup-ernie-and-the-family-mckone.html"><strong>Ernie and The Family McKone</strong><em>Live set</em></a>
+        <a href="lineup-gavin-holligan.html"><strong>Gavin Holligan</strong><em>Live set</em></a>
+        <a href="lineup-djs.html"><strong>DJs</strong><em>Richie Tee, Paul Lewis, Richard Marzetti</em></a>
+      </div>
+      <div class="event-actions">
+        <a class="btn btn-fill" href="gallery-2026.html">2026 gallery</a>
+      </div>
+    </section>
+
+    <div class="archive-grid">
+      <a class="archive-card" href="gallery-2025.html" id="all-dayer-2025">
+        <h3>Saturday Love #2 · 2025</h3>
+        <p>The second All Dayer at Broomfield Park. Browse the photos from the day.</p>
+      </a>
+      <a class="archive-card" href="gallery-2024.html" id="all-dayer-2024">
+        <h3>Saturday Love #1 · 2024</h3>
+        <p>Where it started. The first Saturday Love All Dayer in Broomfield Park.</p>
+      </a>
+    </div>
+  </main>
+
+  <div id="footer-container"></div>
+  <script src="components/header.js?v=32"></script>
+  <script src="components/footer.js?v=16"></script>
+</body>
+</html>

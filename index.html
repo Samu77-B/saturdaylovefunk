@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Dancefloor Reunion was a huge success — Saturday Love Funk at Scala Kings Cross</title>
-    <meta name="description" content="Thank you. Saturday Love Funk’s Dancefloor Reunion at Scala Kings Cross on Sunday 8th November 2026 was a huge success. Relive the afternoon and night with our video compilation, and stay tuned for the next one.">
-    <meta name="keywords" content="Saturday Love Funk, Dancefloor Reunion, Scala Kings Cross, Brit Funk, jazz funk, soul, boogie, London club night, Colin Curtis, Graham ‘Grumpy’ Brown, Akin Shenbanjo Jr., Abi Clarke, Paul Lewis, Richard Marzetti, Richie Tee">
+    <title>Saturday Love Funk 2027 — SLF Scala in March and the All Dayer on 10th July</title>
+    <meta name="description" content="What’s next: SLF Scala in March 2027 at Kings Cross, and Saturday Love All Dayer on Saturday 10th July 2027 at Broomfield Park. Sign up for news and the line-up.">
+    <meta name="keywords" content="Saturday Love Funk, SLF Scala, Saturday Love All Dayer, Broomfield Park, Scala Kings Cross, Brit Funk, jazz funk, soul, boogie, London, 2027">
     <meta name="author" content="Saturday Love Funk">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="googlebot" content="index, follow">
@@ -15,8 +15,8 @@
     <!-- Open Graph / Facebook / AI Search -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://saturdaylovefunk.com/">
-    <meta property="og:title" content="The Dancefloor Reunion was a huge success — Saturday Love Funk at Scala">
-    <meta property="og:description" content="Thank you. The Dancefloor Reunion packed Scala Kings Cross on Sunday 8th November 2026. Relive the afternoon and night with our video compilation.">
+    <meta property="og:title" content="Saturday Love Funk 2027 — Scala in March and the All Dayer on 10th July">
+    <meta property="og:description" content="SLF Scala comes to Kings Cross in March 2027, then Saturday Love All Dayer returns on Saturday 10th July. Stay in the loop for the line-up.">
     <meta property="og:image" content="https://saturdaylovefunk.com/images/abi-hero-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -27,8 +27,8 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://saturdaylovefunk.com/">
-    <meta name="twitter:title" content="The Dancefloor Reunion was a huge success — Saturday Love Funk at Scala">
-    <meta name="twitter:description" content="Thank you. The Dancefloor Reunion packed Scala Kings Cross on Sunday 8th November 2026. Relive the afternoon and night with our video compilation.">
+    <meta name="twitter:title" content="Saturday Love Funk 2027 — Scala in March and the All Dayer on 10th July">
+    <meta name="twitter:description" content="SLF Scala comes to Kings Cross in March 2027, then Saturday Love All Dayer returns on Saturday 10th July. Stay in the loop for the line-up.">
     <meta name="twitter:image" content="https://saturdaylovefunk.com/images/abi-hero-image.png">
     <meta name="twitter:image:alt" content="Packed dancefloor at Saturday Love Funk’s Dancefloor Reunion, Scala Kings Cross">
     
@@ -1060,6 +1060,190 @@
             .hero {
                 height: 900px;
                 min-height: 900px;
+            }
+        }
+
+        .hero--upcoming {
+            height: auto;
+            min-height: 0;
+            justify-content: flex-start;
+            padding-top: 28px;
+            padding-bottom: 72px;
+        }
+
+        @media (min-width: 768px) {
+            .hero--upcoming {
+                height: auto;
+                min-height: 0;
+                padding-top: 96px;
+                padding-bottom: 100px;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .hero--upcoming {
+                height: auto;
+                min-height: 0;
+                padding-top: 108px;
+                padding-bottom: 120px;
+            }
+        }
+
+        @media (min-width: 1440px) {
+            .hero--upcoming {
+                height: auto;
+                min-height: 0;
+                padding-top: 116px;
+                padding-bottom: 140px;
+            }
+        }
+
+        .hero-event-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+            max-width: 920px;
+            margin: 8px auto 28px;
+            text-align: left;
+        }
+
+        @media (min-width: 768px) {
+            .hero-event-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 24px;
+                margin: 12px auto 36px;
+            }
+        }
+
+        .hero-event-card {
+            background: rgba(10, 10, 10, 0.78);
+            border: 1px solid rgba(201, 169, 97, 0.38);
+            border-radius: 10px;
+            overflow: hidden;
+            -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+        }
+
+        .hero-event-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            display: block;
+        }
+
+        @media (min-width: 768px) {
+            .hero-event-card img {
+                height: 168px;
+            }
+        }
+
+        .hero-event-card-body {
+            padding: 18px 18px 20px;
+        }
+
+        @media (min-width: 768px) {
+            .hero-event-card-body {
+                padding: 22px 22px 24px;
+            }
+        }
+
+        .hero-event-kicker {
+            display: inline-block;
+            font-family: 'MiSans', sans-serif;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: #1a1208;
+            background: linear-gradient(45deg, var(--gold), var(--cream-beige));
+            padding: 5px 10px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+        }
+
+        a.hero-event-kicker--link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        a.hero-event-kicker--link i {
+            font-size: 13px;
+            line-height: 1;
+            margin: 0;
+        }
+
+        a.hero-event-kicker--link:hover,
+        a.hero-event-kicker--link:focus-visible {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 16px rgba(201, 169, 97, 0.45);
+            color: #1a1208;
+        }
+
+        .hero-event-card h2 {
+            font-family: 'Super Brave', 'Anton', Impact, 'Arial Black', sans-serif;
+            font-size: 22px;
+            line-height: 1.15;
+            text-transform: uppercase;
+            color: var(--text-light);
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        @media (min-width: 768px) {
+            .hero-event-card h2 {
+                font-size: 26px;
+            }
+        }
+
+        .hero-event-date {
+            font-family: 'NotoSerifSC-Reg', Georgia, serif;
+            font-style: italic;
+            font-size: 16px;
+            color: var(--primary-orange);
+            margin-bottom: 6px;
+        }
+
+        .hero-event-venue,
+        .hero-event-note {
+            font-family: 'MiSans', sans-serif;
+            font-size: 14px;
+            color: #ccc;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        .hero-event-note {
+            color: #aaa;
+            margin-top: 10px;
+        }
+
+        .past-teaser {
+            text-align: center;
+            padding: 8px 20px 64px;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .past-teaser p {
+            font-family: 'MiSans', sans-serif;
+            font-size: 15px;
+            color: rgba(245, 241, 240, 0.88);
+            line-height: 1.7;
+            margin-bottom: 18px;
+        }
+
+        @media (min-width: 768px) {
+            .past-teaser {
+                padding-bottom: 80px;
+            }
+
+            .past-teaser p {
+                font-size: 16px;
             }
         }
 
@@ -3217,6 +3401,19 @@
 </head>
 <body>
 
+    <script>
+        (function () {
+            var map = {
+                '#scala-recap': 'past-events.html#scala-2026',
+                '#lineup': 'past-events.html#scala-2026',
+                '#past-lineup': 'past-events.html#all-dayer-2026',
+                '#running-order': 'past-events.html#all-dayer-2026'
+            };
+            var dest = map[window.location.hash];
+            if (dest) window.location.replace(dest);
+        })();
+    </script>
+
     <!-- Grid Texture -->
     <div class="grid-overlay"></div>
 
@@ -3224,127 +3421,54 @@
     <div id="header-container"></div>
 
     <!-- Hero -->
-    <section class="hero">
-        <img class="hero-image" src="images/abi-hero-image.png" alt="Packed dancefloor at Saturday Love Funk’s Dancefloor Reunion, Scala Kings Cross, with Abi Clarke on stage">
+    <section class="hero hero--upcoming" id="upcoming">
+        <img class="hero-image" src="images/abi-hero-image.png" alt="Packed dancefloor at Saturday Love Funk, Scala Kings Cross">
         <div class="hero-overlay"></div>
         
-        <!-- Decorative Circle -->
         <div class="deco-circle" style="top: 20%; right: 15%; width: 300px; height: 300px;"></div>
         
         <div class="hero-content fade-in-up">
-            <p class="hero-success-badge fade-in-up" style="transition-delay: 0.15s;">A huge success</p>
-            <p class="hero-tagline fade-in-up" style="transition-delay: 0.25s;">Thank you for coming</p>
-            <h1 class="hero-title fade-in-up" style="transition-delay: 0.4s;">The Dancefloor Reunion</h1>
-            <p class="hero-subtitle fade-in-up" style="transition-delay: 0.5s;">Sunday 8th November 2026 · Kings Cross</p>
-            <h2 class="hero-next fade-in-up" style="transition-delay: 0.65s;">We will be having more SLF events in 2027</h2>
-            <div class="hero-actions fade-in-up" style="transition-delay: 0.8s;">
+            <p class="hero-tagline fade-in-up" style="transition-delay: 0.15s;">What's next</p>
+            <h1 class="hero-title fade-in-up" style="transition-delay: 0.3s;">Saturday Love Funk 2027</h1>
+            <p class="hero-subtitle fade-in-up" style="transition-delay: 0.45s;">Coming Events for 2027</p>
+
+            <div class="hero-event-grid fade-in-up" style="transition-delay: 0.55s;">
+                <article class="hero-event-card">
+                    <img src="images/abi-hero-image.png" alt="Scala Kings Cross dancefloor">
+                    <div class="hero-event-card-body">
+                        <span class="hero-event-kicker">Coming soon</span>
+                        <h2>SLF Scala</h2>
+                        <p class="hero-event-date">March 2027</p>
+                        <p class="hero-event-venue">Scala, Kings Cross</p>
+                        <p class="hero-event-note">Line-up to be announced. Sign up and be first to know.</p>
+                    </div>
+                </article>
+                <article class="hero-event-card">
+                    <img src="images/SLF 2026 Gallery Images/20260711_185546.jpg" alt="Saturday Love Funk All Dayer at Broomfield Park">
+                    <div class="hero-event-card-body">
+                        <a class="hero-event-kicker hero-event-kicker--link" href="slf-all-dayer-2027.ics" download="Saturday-Love-All-Dayer-2027.ics" aria-label="Save Saturday Love All Dayer, 10 July 2027, to your calendar">
+                            <i class="ri-calendar-event-line" aria-hidden="true"></i>
+                            Save the date
+                        </a>
+                        <h2>Saturday Love All Dayer</h2>
+                        <p class="hero-event-date">Saturday 10th July 2027</p>
+                        <p class="hero-event-venue">Broomfield Park, Palmers Green</p>
+                        <p class="hero-event-note">The outdoor all-dayer returns. Line-up to be announced.</p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="hero-actions fade-in-up" style="transition-delay: 0.7s;">
                 <a href="#newsletter" class="btn btn-fill hero-signup-btn"><i class="ri-mail-send-line" aria-hidden="true"></i> Stay in the loop</a>
-                <a href="#scala-recap" class="btn">Watch the recap</a>
+                <a href="past-events.html" class="btn">Past events</a>
             </div>
         </div>
     </section>
 
-    <!-- Event Details Cards -->
-    <section class="info-cards">
-        <div class="card">
-            <i class="ri-heart-fill"></i>
-            <h3>Thank You</h3>
-            <p>To everyone who came, danced and kept the groove alive</p>
-        </div>
-        <div class="card">
-            <i class="ri-time-line"></i>
-            <h3>The Time</h3>
-            <p>2pm to 10pm of jazz funk, soul and boogie</p>
-        </div>
-        <div class="card">
-            <i class="ri-map-pin-line"></i>
-            <h3>Scala Kings Cross</h3>
-            <p>A packed dancefloor reunion to remember</p>
-        </div>
-    </section>
-
-    <!-- Recap video -->
-    <section id="scala-recap" class="scala-recap">
-        <div class="section-label fade-in">THE NIGHT AT SCALA</div>
-        <h2 class="section-title text-gold fade-in-up" style="font-size: 36px; margin-bottom: 16px; transition-delay: 0.2s;">Relive The Groove</h2>
-        <p class="scala-recap-copy fade-in-up" style="transition-delay: 0.25s;">
-            A compilation from the afternoon and night — the dancefloor, the DJs, the lights. Scala was packed and the reunion was a huge success.
-        </p>
-        <div class="scala-recap-player fade-in-up" style="transition-delay: 0.3s;">
-            <video controls playsinline preload="metadata" poster="images/abi-hero-image.png" aria-label="Saturday Love Funk Scala 2026 compilation from the afternoon and night">
-                <source src="vids/SLF%20Scala%2026%20-%20small.mp4" type="video/mp4">
-            </video>
-        </div>
-        <div style="text-align: center; margin-top: 28px;">
-            <button onclick="shareEvent()" class="btn fade-in-up" style="transition-delay: 0.4s;">
-                <i class="ri-share-line" style="margin-right: 8px;"></i>
-                Share the night
-            </button>
-        </div>
-    </section>
-
-    <!-- November Lineup -->
-    <section id="lineup" class="lineup-section lineup-section--november">
-        <div class="lineup-overlay"></div>
-        <div class="lineup-content">
-            <div class="afro-deco scale-in"></div>
-            <div class="section-label fade-in">WHO PLAYED</div>
-            <h2 class="section-title text-gold fade-in-up" style="font-size: 36px; margin-bottom: 16px; transition-delay: 0.2s;">THE DJS WHO LIT UP SCALA</h2>
-            <p class="fade-in-up" style="color: rgba(255,255,255,0.85); max-width: 640px; margin: 0 auto 40px; font-family: 'MiSans', sans-serif; font-size: 16px; line-height: 1.6; text-align: center; transition-delay: 0.25s;">
-                The Dancefloor Reunion · Sunday 8th November 2026 · Scala Kings Cross
-            </p>
-
-            <div class="nov-dj-grid">
-                <a class="nov-dj-card fade-in-up" style="transition-delay: 0.25s;" href="lineup-november-djs.html#colin-curtis">
-                    <img src="images/Colin-01.jpg" alt="Colin Curtis on the decks at Scala">
-                    <h3>Colin Curtis</h3>
-                    <p>Jazz Dance Fusion<br>HitMix Radio 107.5 FM</p>
-                </a>
-                <a class="nov-dj-card fade-in-up" style="transition-delay: 0.3s;" href="lineup-november-djs.html#graham-grumpy-brown">
-                    <img src="images/Graham-01.jpg" alt="Graham ‘Grumpy’ Brown on the decks at Scala">
-                    <h3>Graham ‘Grumpy’ Brown</h3>
-                    <p>Music Without Labels</p>
-                </a>
-                <a class="nov-dj-card fade-in-up" style="transition-delay: 0.35s;" href="lineup-november-djs.html#akin-shenbanjo-jr">
-                    <img src="images/Akin-01.jpg" alt="Akin Shenbanjo Jr. on the decks at Scala">
-                    <h3>Akin Shenbanjo Jr.</h3>
-                    <p>Streetsounds Radio</p>
-                </a>
-                <a class="nov-dj-card fade-in-up" style="transition-delay: 0.4s;" href="lineup-november-djs.html#abi-clarke">
-                    <img src="images/Abi-01.jpg" alt="Abi Clarke on the decks at Scala">
-                    <h3>Abi Clarke</h3>
-                    <p>Mi-Soul Radio</p>
-                </a>
-                <a class="nov-dj-card fade-in-up" style="transition-delay: 0.45s;" href="lineup-november-djs.html#paul-lewis">
-                    <img src="images/Paul-01.jpg" alt="Paul Lewis on the decks at Scala">
-                    <h3>Paul Lewis</h3>
-                    <p>Solar Radio</p>
-                </a>
-                <a class="nov-dj-card fade-in-up" style="transition-delay: 0.5s;" href="lineup-november-djs.html#richard-marzetti">
-                    <img src="images/Richard-01.jpg" alt="Richard Marzetti on the decks at Scala">
-                    <h3>Richard Marzetti</h3>
-                    <p>Solar Radio</p>
-                </a>
-                <a class="nov-dj-card fade-in-up" style="transition-delay: 0.55s;" href="lineup-november-djs.html#richie-tee">
-                    <img src="images/Richie-01.jpg" alt="Richie Tee on the decks at Scala">
-                    <h3>Richie Tee</h3>
-                    <p>DiverseFM &amp; Jazz FM</p>
-                </a>
-                <div class="nov-dj-card nov-dj-card--guest fade-in-up" style="transition-delay: 0.6s;">
-                    <a class="nov-dj-card-main" href="lineup-november-djs.html#linda-muriel">
-                        <span class="nov-dj-guest-badge">Special Surprise Guest</span>
-                        <img src="images/Linda-Muriel-01.jpg" alt="Linda Muriel performing at Scala">
-                        <h3>Linda Muriel</h3>
-                        <p>Incognito</p>
-                    </a>
-                    <a class="nov-dj-listen" href="https://open.spotify.com/track/3kt9MsJqfoZ0xBNQmIab9q" target="_blank" rel="noopener noreferrer">
-                        <i class="ri-spotify-fill" aria-hidden="true"></i> Simple Melody
-                    </a>
-                </div>
-            </div>
-
-            <a href="lineup-november-djs.html" class="btn fade-in-up" style="transition-delay: 0.65s;">Meet the DJs</a>
-        </div>
+    <!-- Last time -->
+    <section class="past-teaser fade-in-up">
+        <p>Last time: The Dancefloor Reunion packed Scala on Sunday 8th November 2026. Relive the night, the DJs and the All Dayer at Broomfield Park.</p>
+        <a href="past-events.html" class="btn">Relive past events</a>
     </section>
 
     <!-- Merch -->
@@ -3375,155 +3499,6 @@
                 <a href="sponsor-philanthropy.html" aria-label="Read about Philanthropy London">
                     <img class="sponsors-logo--phil" src="Sponsor-Phil.png" alt="Philanthropy CIC logo" loading="lazy" decoding="async">
                 </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Past Lineup Section (July 2026 All-Dayer) -->
-    <section id="past-lineup" class="lineup-section past-lineup-collapsed">
-        <div class="lineup-overlay"></div>
-        <div class="lineup-content">
-            <div class="afro-deco scale-in"></div>
-            <div class="section-label fade-in">Past Event</div>
-            <h2 class="section-title text-gold fade-in-up" style="font-size: 36px; margin-bottom: 16px; transition-delay: 0.2s;">SLF26 ALL-DAYER LINE UP</h2>
-            <button type="button" class="btn past-lineup-toggle fade-in-up" id="past-lineup-toggle" style="transition-delay: 0.25s;" aria-expanded="false" aria-controls="past-lineup-panel">
-                <i class="ri-arrow-down-s-line" aria-hidden="true"></i>
-                <span class="past-lineup-toggle-label">Open Line Up</span>
-            </button>
-
-            <div id="past-lineup-panel" class="past-lineup-panel" hidden>
-            <p class="fade-in-up" style="color: rgba(255,255,255,0.85); max-width: 640px; margin: 0 auto 40px; font-family: 'MiSans', sans-serif; font-size: 16px; line-height: 1.6; text-align: center; transition-delay: 0.25s;">
-                Our 3rd All Dayer at Broomfield Park on 11th July 2026 was a huge success. Relive the artists and DJs who made the day.
-            </p>
-
-            <div class="lineup-grid">
-                <a class="lineup-band-card fade-in-up" style="transition-delay: 0.25s;" href="lineup-city-funk-orchestra.html" aria-label="City Funk Orchestra - view details">
-                    <div class="lineup-video-wrap">
-                        <video class="lineup-card-video" muted loop playsinline preload="none" aria-label="City Funk Orchestra">
-                            <source src="vids/CFO_01.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="lineup-card-scrim" aria-hidden="true"></div>
-                    <div class="lineup-card-text">
-                        <h3 class="lineup-band-name">City Funk Orchestra</h3>
-                        <p class="lineup-band-sub">feat. Imaani &amp; Mary Pearce</p>
-                    </div>
-                </a>
-                <a class="lineup-band-card fade-in-up" style="transition-delay: 0.35s;" href="lineup-shakatak.html" aria-label="Shakatak - view details">
-                    <div class="lineup-video-wrap">
-                        <video class="lineup-card-video" muted loop playsinline preload="none" aria-label="Shakatak">
-                            <source src="vids/SLF_Shakatak.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="lineup-card-scrim" aria-hidden="true"></div>
-                    <div class="lineup-card-text">
-                        <h3 class="lineup-band-name">Shakatak</h3>
-                        <p class="lineup-band-sub">Legendary Funk &amp; Soul Band</p>
-                    </div>
-                </a>
-                <a class="lineup-band-card lineup-band-card--sasha fade-in-up" style="transition-delay: 0.45s;" href="lineup-sasha-bond.html" aria-label="Sasha Jane Bond - view details">
-                    <div class="lineup-video-wrap">
-                        <video class="lineup-card-video" muted loop playsinline preload="none" aria-label="Sasha Jane Bond">
-                            <source src="vids/SashaBond.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="lineup-card-scrim" aria-hidden="true"></div>
-                    <div class="lineup-card-text">
-                        <h3 class="lineup-band-name">Sasha Jane Bond</h3>
-                        <p class="lineup-band-sub">and her band Askalberto</p>
-                    </div>
-                </a>
-                <a class="lineup-band-card fade-in-up" style="transition-delay: 0.55s;" href="lineup-ernie-and-the-family-mckone.html" aria-label="Ernie and The Family McKone - view details">
-                    <div class="lineup-video-wrap">
-                        <video class="lineup-card-video" muted loop playsinline preload="none" aria-label="Ernie and The Family McKone">
-                            <source src="vids/Ernie.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="lineup-card-scrim" aria-hidden="true"></div>
-                    <div class="lineup-card-text">
-                        <h3 class="lineup-band-name">Ernie and The Family McKone</h3>
-                    </div>
-                </a>
-                <a class="lineup-band-card fade-in-up" style="transition-delay: 0.65s;" href="lineup-gavin-holligan.html" aria-label="Gavin Holligan - view details">
-                    <div class="lineup-video-wrap">
-                        <video class="lineup-card-video" muted loop playsinline preload="none" aria-label="Gavin Holligan">
-                            <source src="vids/GavinHolligan02.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="lineup-card-scrim" aria-hidden="true"></div>
-                    <div class="lineup-card-text">
-                        <h3 class="lineup-band-name">Gavin Holligan</h3>
-                    </div>
-                </a>
-                <a class="lineup-band-card lineup-band-card--djs fade-in-up" style="transition-delay: 0.75s;" href="lineup-djs.html" aria-label="DJs - view details">
-                    <div class="lineup-video-wrap">
-                        <video class="lineup-card-video" muted loop playsinline preload="none" aria-label="DJs at Saturday Love Funk">
-                            <source src="vids/SLF-DJ.mp4" type="video/mp4">
-                        </video>
-                    </div>
-                    <div class="lineup-card-scrim" aria-hidden="true"></div>
-                    <div class="lineup-card-text">
-                        <h3 class="lineup-band-name">DJs</h3>
-                        <p class="lineup-band-sub">Richie Tee (Diverse FM, Jazz FM)<br>Paul Lewis (Solar Radio)<br>Richard Marzetti (Solar Radio)</p>
-                    </div>
-                </a>
-            </div>
-
-            <div id="running-order" class="lineup-schedule fade-in-up" style="transition-delay: 0.85s;">
-                <h3 class="lineup-schedule-title">Running Order Was</h3>
-                <p class="lineup-schedule-gates">Gates opened 1PM</p>
-                <ol class="lineup-schedule-list">
-                    <li class="lineup-schedule-item">
-                        <span class="lineup-schedule-time">2PM – 2.30PM</span>
-                        <span class="lineup-schedule-act">Richie Tee (Jazz FM / DiverseFM)</span>
-                    </li>
-                    <li class="lineup-schedule-item">
-                        <span class="lineup-schedule-time">2.30PM – 3.15PM</span>
-                        <span class="lineup-schedule-act">Paul Lewis (Solar Radio) <span aria-hidden="true">(45 mins)</span></span>
-                    </li>
-                    <li class="lineup-schedule-item">
-                        <span class="lineup-schedule-time">3.15PM – 3.45PM</span>
-                        <span class="lineup-schedule-act lineup-schedule-act--live">Live Act – Sasha Bond <span aria-hidden="true">(30 mins)</span></span>
-                    </li>
-                    <li class="lineup-schedule-item">
-                        <span class="lineup-schedule-time">3.45PM – 4.00PM</span>
-                        <span class="lineup-schedule-act">Richard Marzetti (Solar Radio) <span aria-hidden="true">(15 mins)</span></span>
-                    </li>
-                    <li class="lineup-schedule-item">
-                        <span class="lineup-schedule-time">4.00PM – 5.10PM</span>
-                        <span class="lineup-schedule-act lineup-schedule-act--live">Ernie and The Family McKone <span aria-hidden="true">(70 mins)</span></span>
-                    </li>
-                    <li class="lineup-schedule-item">
-                        <span class="lineup-schedule-time">5.10PM – 5.45PM</span>
-                        <span class="lineup-schedule-act">Richard Marzetti (Solar Radio) <span aria-hidden="true">(35 mins)</span></span>
-                    </li>
-                    <li class="lineup-schedule-item">
-                        <span class="lineup-schedule-time">5.45PM – 6.15PM</span>
-                        <span class="lineup-schedule-act lineup-schedule-act--live">Live Act – Gavin Holligan <span aria-hidden="true">(30 mins)</span></span>
-                    </li>
-                    <li class="lineup-schedule-item">
-                        <span class="lineup-schedule-time">6.15PM – 6.40PM</span>
-                        <span class="lineup-schedule-act">Richard Marzetti (Solar Radio) <span aria-hidden="true">(25 mins)</span></span>
-                    </li>
-                    <li class="lineup-schedule-item">
-                        <span class="lineup-schedule-time">6.40PM – 8.00PM</span>
-                        <span class="lineup-schedule-act lineup-schedule-act--live">Shakatak <span aria-hidden="true">(80 mins)</span></span>
-                    </li>
-                    <li class="lineup-schedule-item">
-                        <span class="lineup-schedule-time">8.00PM – 8.40PM</span>
-                        <span class="lineup-schedule-act">Paul Lewis (Solar Radio) <span aria-hidden="true">(40 mins)</span></span>
-                    </li>
-                    <li class="lineup-schedule-item">
-                        <span class="lineup-schedule-time">8.40PM – 9.55PM</span>
-                        <span class="lineup-schedule-act lineup-schedule-act--live">City Funk Orchestra</span>
-                    </li>
-                </ol>
-            </div>
-
-            <button type="button" class="btn past-lineup-toggle past-lineup-close">
-                <i class="ri-arrow-up-s-line" aria-hidden="true"></i>
-                Close Line Up
-            </button>
             </div>
         </div>
     </section>
@@ -3593,7 +3568,7 @@
         <div class="newsletter-overlay"></div>
         <div class="newsletter-content fade-in-up">
             <h2 class="newsletter-title fade-in-up">Don't Miss The Beat</h2>
-            <p class="newsletter-desc fade-in-up" style="transition-delay: 0.2s;">Thank you for making Scala such a night. Sign up for news and the next Saturday Love Funk event.</p>
+            <p class="newsletter-desc fade-in-up" style="transition-delay: 0.2s;">Sign up for news, line-up drops and tickets for SLF Scala in March and the All Dayer on 10th July.</p>
             <div class="fade-in-up" style="transition-delay: 0.4s;">
                 <!-- Begin Brevo Form -->
                 <!-- START - We recommend to place the below code where you want the form in your website html  -->
@@ -3700,8 +3675,8 @@
     <div id="footer-container"></div>
 
     <!-- Reusable Components -->
-    <script src="components/header.js?v=31"></script>
-    <script src="components/footer.js?v=15"></script>
+    <script src="components/header.js?v=32"></script>
+    <script src="components/footer.js?v=16"></script>
     <script src="components/led-meter.js?v=2"></script>
 
     <script>
@@ -3775,77 +3750,6 @@
         
         function openShareWindow(url) {
             window.open(url, 'share', 'width=600,height=400,scrollbars=yes,resizable=yes');
-        }
-
-        // Calendar Event Download Function
-        function downloadCalendarEvent() {
-            // Event details
-            const eventTitle = "Saturday Love Funk — The Big Club All Dayer";
-            const eventDescription = "Saturday Love Funk presents The Big Club All Dayer. The Dancefloor Reunion 70s & 80s Jazz Funk, Soul and Boogie. At Scala Kings Cross. Doors open 1pm, music 2pm to 10pm. DJs: Colin Curtis, Graham ‘Grumpy’ Brown, Akin Shenbanjo Jr., Abi Clarke, Paul Lewis, Richard Marzetti, Richie Tee.";
-            const eventLocation = "Scala, 275 Pentonville Road, Kings Cross, London N1 9NL";
-            const eventStart = "20261108T140000Z"; // Nov 8, 2026, 2:00 PM GMT
-            const eventEnd = "20261108T220000Z";   // Nov 8, 2026, 10:00 PM GMT
-            
-            // Detect user's device/OS
-            const userAgent = navigator.userAgent.toLowerCase();
-            const isIOS = /iphone|ipad|ipod/.test(userAgent);
-            const isAndroid = /android/.test(userAgent);
-            const isMac = /macintosh|mac os x/.test(userAgent);
-            
-            // Generate .ics file content
-            const icsContent = [
-                "BEGIN:VCALENDAR",
-                "VERSION:2.0",
-                "PRODID:-//Saturday Love Funk//Event//EN",
-                "CALSCALE:GREGORIAN",
-                "METHOD:PUBLISH",
-                "BEGIN:VEVENT",
-                "UID:saturday-love-funk-big-club-night-all-dayer-2026@saturdaylovefunk.com",
-                "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + "Z",
-                "DTSTART:" + eventStart,
-                "DTEND:" + eventEnd,
-                "SUMMARY:" + eventTitle,
-                "DESCRIPTION:" + eventDescription.replace(/\n/g, "\\n"),
-                "LOCATION:" + eventLocation,
-                "STATUS:CONFIRMED",
-                "SEQUENCE:0",
-                "BEGIN:VALARM",
-                "TRIGGER:-PT24H",
-                "ACTION:DISPLAY",
-                "DESCRIPTION:Reminder: Saturday Love Funk — The Big Club All Dayer tomorrow!",
-                "END:VALARM",
-                "END:VEVENT",
-                "END:VCALENDAR"
-            ].join("\r\n");
-            
-            // For iOS and Mac, try to open in default calendar app
-            if (isIOS || isMac) {
-                const dataUri = "data:text/calendar;charset=utf-8," + encodeURIComponent(icsContent);
-                window.location.href = dataUri;
-            } 
-            // For Android and others, offer Google Calendar link or download
-            else {
-                // Try Google Calendar first (works on most platforms)
-                const googleCalendarUrl = "https://calendar.google.com/calendar/render?action=TEMPLATE" +
-                    "&text=" + encodeURIComponent(eventTitle) +
-                    "&dates=" + eventStart + "/" + eventEnd +
-                    "&details=" + encodeURIComponent(eventDescription) +
-                    "&location=" + encodeURIComponent(eventLocation);
-                
-                // Open Google Calendar in new tab
-                window.open(googleCalendarUrl, '_blank', 'noopener,noreferrer');
-                
-                // Also trigger download as fallback
-                const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
-                const url = window.URL.createObjectURL(blob);
-                const link = document.createElement('a');
-                link.href = url;
-                link.download = 'saturday-love-funk-big-club-all-dayer.ics';
-                document.body.appendChild(link);
-                link.click();
-                document.body.removeChild(link);
-                window.URL.revokeObjectURL(url);
-            }
         }
 
         // Past lineup: collapsed until Open is clicked
@@ -4005,52 +3909,54 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "MusicEvent",
-        "name": "Saturday Love Funk — The Dancefloor Reunion at Scala",
-        "description": "Saturday Love Funk’s Dancefloor Reunion at Scala Kings Cross on Sunday 8th November 2026 was a huge success. 70s & 80s Jazz Funk, Soul and Boogie. DJs: Colin Curtis, Graham ‘Grumpy’ Brown, Akin Shenbanjo Jr., Abi Clarke, Paul Lewis, Richard Marzetti, Richie Tee.",
-        "startDate": "2026-11-08T14:00:00+00:00",
-        "endDate": "2026-11-08T22:00:00+00:00",
-        "doorTime": "2026-11-08T13:00:00+00:00",
-        "eventStatus": "https://schema.org/EventScheduled",
-        "image": "https://saturdaylovefunk.com/images/abi-hero-image.png",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "performer": [
-            { "@type": "Person", "name": "Colin Curtis" },
-            { "@type": "Person", "name": "Graham ‘Grumpy’ Brown" },
-            { "@type": "Person", "name": "Akin Shenbanjo Jr." },
-            { "@type": "Person", "name": "Abi Clarke" },
-            { "@type": "Person", "name": "Paul Lewis" },
-            { "@type": "Person", "name": "Richard Marzetti" },
-            { "@type": "Person", "name": "Richie Tee" },
-            { "@type": "Person", "name": "Linda Muriel" }
-        ],
-        "location": {
-            "@type": "Place",
-            "name": "Scala",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "275 Pentonville Road",
-                "addressLocality": "Kings Cross",
-                "addressRegion": "London",
-                "postalCode": "N1 9NL",
-                "addressCountry": "GB"
-            }
-        },
+        "@type": "EventSeries",
+        "name": "Saturday Love Funk 2027",
+        "description": "SLF Scala in March 2027 at Kings Cross, and Saturday Love All Dayer on Saturday 10th July 2027 at Broomfield Park.",
+        "url": "https://saturdaylovefunk.com/",
         "organizer": {
             "@type": "Organization",
             "name": "Saturday Love Funk",
             "url": "https://saturdaylovefunk.com"
         },
-        "sponsor": {
-            "@type": "Organization",
-            "name": "Winkworth"
-        },
-        "genre": ["Brit Funk", "Funk", "Soul", "Disco", "Rare Groove", "Jazz Funk", "Boogie"],
-        "offers": {
-            "@type": "Offer",
-            "availability": "https://schema.org/SoldOut",
-            "priceCurrency": "GBP"
-        }
+        "subEvent": [
+            {
+                "@type": "MusicEvent",
+                "name": "SLF Scala",
+                "startDate": "2027-03",
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "image": "https://saturdaylovefunk.com/images/abi-hero-image.png",
+                "location": {
+                    "@type": "Place",
+                    "name": "Scala",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "275 Pentonville Road",
+                        "addressLocality": "Kings Cross",
+                        "addressRegion": "London",
+                        "postalCode": "N1 9NL",
+                        "addressCountry": "GB"
+                    }
+                }
+            },
+            {
+                "@type": "MusicEvent",
+                "name": "Saturday Love All Dayer",
+                "startDate": "2027-07-10",
+                "eventStatus": "https://schema.org/EventScheduled",
+                "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                "location": {
+                    "@type": "Place",
+                    "name": "Broomfield Park",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Palmers Green",
+                        "addressRegion": "London",
+                        "addressCountry": "GB"
+                    }
+                }
+            }
+        ]
     }
     </script>
     

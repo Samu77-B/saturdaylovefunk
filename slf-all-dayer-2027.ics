@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Saturday Love Funk//All Dayer 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saturday-love-all-dayer-2027-07-10@saturdaylovefunk.com
+DTSTAMP:20261207T140000Z
+DTSTART:20270710T130000Z
+DTEND:20270710T210000Z
+SUMMARY:Saturday Love All Dayer
+DESCRIPTION:Saturday Love Funk All Dayer at Broomfield Park, Palmers Green. Line-up to be announced. https://saturdaylovefunk.com/
+LOCATION:Broomfield Park, Palmers Green, London
+STATUS:CONFIRMED
+SEQUENCE:0
+BEGIN:VALARM
+TRIGGER:-PT24H
+ACTION:DISPLAY
+DESCRIPTION:Reminder: Saturday Love All Dayer tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
